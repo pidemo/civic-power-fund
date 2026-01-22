@@ -1,5 +1,6 @@
 console.log('options.js');
 
+// function to nest options inside their parent question
 const setOptions = () => {
     const wrappers = document.querySelectorAll('[data-question-atid]');
 
@@ -15,4 +16,12 @@ const setOptions = () => {
     });
 };
 
+// function to clean up the CMS by removing invisible elements
+const cleanCMS = () => {
+    document.querySelectorAll('.w-condition-invisible').forEach(element => {
+        element.remove();
+    });
+};
+
 setOptions();
+cleanCMS();
