@@ -1,5 +1,3 @@
-console.log('options.js');
-
 // function to nest options inside their parent question
 const setOptions = () => {
     const wrappers = document.querySelectorAll('[data-question-atid]');
